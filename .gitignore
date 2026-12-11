@@ -1,0 +1,17 @@
+# ---- Build toolchain (portable compiler, ~700 MB) ----
+_tools/
+
+# ---- Local backups ----
+backup_v1/
+
+# ---- Compiled binaries ----
+*.o
+*.obj
+*.ilk
+*.pdb
+build/
+cmake-build-*/
+
+# ---- GLM: ship only the headers, drop the upstream docs, tests and git metadata ----
+third_party/glm/*
+!third_party/glm/glm/
